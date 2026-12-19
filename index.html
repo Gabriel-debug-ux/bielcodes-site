@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BielCodes | Sites e landing pages para pequenos negócios</title>
+<meta name="description" content="Gabriel (BielCodes): desenvolvedor freelancer de sites, landing pages e cardápios digitais para pequenos negócios.">
+<meta property="og:title" content="BielCodes | Sites e landing pages para pequenos negócios">
+<meta property="og:description" content="Seu site no ar em poucos dias, com preço combinado antes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%230f172a'/%3E%3Ctext x='50' y='66' font-size='46' text-anchor='middle' font-family='monospace' font-weight='700' fill='%235b7cff'%3E%3C/%3E%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6fa;--surface:#fff;--ink:#0f172a;--muted:#55607a;--line:#d5dbe8;--brand:#2540e8;--on-brand:#fff;--soft:#e4e9fb}
+@media (prefers-color-scheme:dark){:root{--bg:#12161f;--surface:#1a2030;--ink:#eef1f8;--muted:#9aa5bf;--line:#2c3550;--brand:#7e93ff;--on-brand:#0b1030;--soft:#232c4d;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Instrument Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+header b{font:700 20px "Bricolage Grotesque",sans-serif}
+header a{color:var(--muted);text-decoration:none;margin-left:18px}
+header a:hover,header a:focus-visible{color:var(--brand)}
+.hero{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;padding:40px 0 64px;align-items:start}
+h1{font-size:clamp(34px,5.4vw,58px);font-weight:700;letter-spacing:-.02em}
+.lead{color:var(--muted);max-width:46ch;margin:18px 0 0}
+.btn{display:inline-block;margin-top:24px;padding:12px 22px;border-radius:6px;background:var(--brand);color:var(--on-brand);font-weight:500;text-decoration:none}
+.btn:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:22px}
+.calc h2{font-size:22px}
+.calc p{margin:4px 0 16px;color:var(--muted);font-size:14px}
+label{display:block;font-size:14px;color:var(--muted);margin:12px 0 4px}
+select{width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.opt{display:flex;gap:10px;align-items:center;margin:8px 0}
+.opt input{width:18px;height:18px;accent-color:var(--brand)}
+.opt label{margin:0;color:var(--ink);font-size:15px}
+.out{margin-top:18px;padding-top:16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.out strong{font:700 34px "Bricolage Grotesque",sans-serif;color:var(--brand)}
+.out span{color:var(--muted);font-size:14px}
+section{padding:48px 0;border-top:1px solid var(--line)}
+section>h2{font-size:30px;margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 24px;max-width:60ch}
+.proj{display:grid;grid-template-columns:1fr 2fr 1fr;gap:20px;padding:20px 0;border-top:1px solid var(--line)}
+.proj h3{font-size:20px}
+.proj p{margin:0;color:var(--muted)}
+.tag{font-size:14px;color:var(--brand)}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:s}
+li{counter-increment:s;padding-top:14px;border-top:3px solid var(--soft)}
+li::before{content:counter(s);display:block;font:700 22px "Bricolage Grotesque",sans-serif;color:var(--brand)}
+li b{display:block;margin:4px 0}
+li span{color:var(--muted);font-size:15px}
+.serv{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 32px;margin:0;padding:0;list-style:none}
+.serv li{counter-increment:none;border:0;padding:8px 0;border-bottom:1px solid var(--line)}
+.serv li::before{content:none}
+footer{padding:48px 0 56px;border-top:1px solid var(--line);color:var(--muted)}
+footer h2{color:var(--ink);font-size:30px;margin-bottom:8px}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-bottom:40px}.proj{grid-template-columns:1fr;gap:6px}ol{grid-template-columns:1fr 1fr}.serv{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:no-preference){.btn{transition:opacity .15s}.btn:hover{opacity:.88}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><b>BielCodes</b><nav><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#processo">Como trabalho</a><a href="#contato">Contato</a></nav></header>
+
+<div class="hero">
+<div>
+<h1>Seu site no ar em poucos dias, com preço combinado antes.</h1>
+<p class="lead">Sou o Gabriel, desenvolvedor freelancer. Crio landing pages, sites institucionais e cardápios digitais para pequenos negócios que querem ser encontrados e atender melhor. Você aprova cada etapa e recebe o código completo.</p>
+<a class="btn" href="#contato">Pedir orçamento</a>
+</div>
+
+<div class="calc" role="group" aria-labelledby="ct">
+<h2 id="ct">Estime seu projeto</h2>
+<p>Valores de referência. O orçamento final é combinado com você.</p>
+<label for="tipo">Tipo de site</label>
+<select id="tipo">
+<option value="900|5">Landing page</option>
+<option value="1800|10" selected>Site institucional</option>
+<option value="3200|18">Catálogo de produtos</option>
+</select>
+<label>Extras</label>
+<div class="opt"><input type="checkbox" id="e1" value="150|1"><label for="e1">Botão de WhatsApp e formulário (+R$ 150)</label></div>
+<div class="opt"><input type="checkbox" id="e2" value="300|2"><label for="e2">Otimização para o Google (+R$ 300)</label></div>
+<div class="opt"><input type="checkbox" id="e3" value="400|3"><label for="e3">Blog para publicar artigos (+R$ 400)</label></div>
+<div class="out"><strong id="preco">R$ 1.800</strong><span id="prazo">Prazo médio: 10 dias úteis</span></div>
+</div>
+</div>
+
+<section id="servicos">
+<h2>O que eu faço</h2>
+<p class="sub">Sites simples, rápidos e que funcionam bem no celular.</p>
+<ul class="serv">
+<li>Landing pages para divulgar um produto ou serviço</li>
+<li>Sites institucionais com poucas páginas</li>
+<li>Cardápios digitais e catálogos de produtos</li>
+<li>Botão de WhatsApp e formulário de contato</li>
+<li>Ajustes e correções em sites já existentes</li>
+<li>Publicação do site e orientação sobre o domínio</li>
+</ul>
+</section>
+
+<section id="projetos">
+<h2>Projetos</h2>
+<p class="sub">Estou começando a freelar e montando meu portfólio. Estes são os projetos de demonstração que mostram como eu trabalho.</p>
+<div class="proj"><div><h3>Este portfólio</h3><span class="tag">Site de apresentação</span></div><p>Página responsiva, com modo escuro e uma calculadora de orçamento interativa que transforma uma regra de preço em uma ferramenta simples de usar.</p><p>HTML, CSS, JavaScript</p></div>
+<div class="proj"><div><h3>Cardápio digital</h3><span class="tag">Em construção</span></div><p>Modelo de cardápio para padarias e lanchonetes, com pedido direto pelo WhatsApp.</p><p>HTML, CSS, JavaScript</p></div>
+<div class="proj"><div><h3>Landing page de serviço local</h3><span class="tag">Em construção</span></div><p>Página de apresentação para um profissional ou comércio do bairro, com foco em gerar contatos.</p><p>HTML, CSS, JavaScript</p></div>
+</section>
+
+<section id="processo">
+<h2>Como trabalho</h2>
+<p class="sub">Etapas claras, para você saber o que esperar.</p>
+<ol>
+<li><b>Conversa</b><span>Entendo o que você precisa e o que o site deve resolver.</span></li>
+<li><b>Proposta</b><span>Escopo, prazo e valor combinados por escrito antes de começar.</span></li>
+<li><b>Desenvolvimento</b><span>Você acompanha um link de teste e pede ajustes.</span></li>
+<li><b>Entrega</b><span>Site publicado, código seu e suporte nos primeiros dias.</span></li>
+</ol>
+</section>
+
+<footer id="contato">
+<h2>Vamos conversar sobre o seu projeto?</h2>
+<p>Conte em duas ou três frases o que você precisa e eu respondo com uma proposta objetiva.</p>
+<a class="btn" href="mailto:SEU-EMAIL-AQUI@exemplo.com">Enviar e-mail</a>
+</footer>
+</div>
+
+<script>
+(function(){
+var t=document.getElementById('tipo'),ex=[1,2,3].map(function(i){return document.getElementById('e'+i)}),p=document.getElementById('preco'),d=document.getElementById('prazo');
+function calc(){
+var b=t.value.split('|'),v=Number(b[0]),dias=Number(b[1]);
+ex.forEach(function(e){if(e.checked){var x=e.value.split('|');v+=Number(x[0]);dias+=Number(x[1])}});
+p.textContent='R$ '+Math.round(v).toLocaleString('pt-BR');
+d.textContent='Prazo médio: '+Math.round(dias)+' dias úteis';
+}
+t.addEventListener('change',calc);
+ex.forEach(function(e){e.addEventListener('change',calc)});
+calc();
+})();
+</script>
+</body>
+</html>
